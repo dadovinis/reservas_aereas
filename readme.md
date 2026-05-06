@@ -1,14 +1,10 @@
----
-created: 2026-04-07T21:13
-updated: 2026-05-06T11:15
----
 # Sistema de Reservas Aéreas
 > AF - Estrutura de dados
 
 ![Preview do Sistema](/preview.png)
 
 ## 🔗 Demonstração
-Acesse o sistema em funcionamento: [Sistema de Reservas Aéreas]()
+Acesse o sistema em funcionamento: [Sistema de Reservas Aéreas](https://dadovinis.github.io/reservas_aereas/)
 
 ## 📝 Descrição
 Trabalho desenvolvido para a disciplina de Estrutura de Dados do curso de Sistemas de Informação da UNIVERSO EAD, sob orientação do Professor João Victor Dos Santos Pereira.
@@ -35,12 +31,12 @@ Sistema para efetuar reserva de passagens aéreas de uma companhia, implementand
 
 1. Clone o repositório
 ```bash
-git clone 
+git clone https://github.com/dadovinis/reservas_aereas
 ```
 
 2. Navegue até o diretório do projeto
 ```bash
-cd sistema-reservas-aereas
+cd reservas-aereas
 ```
 
 3. Abra o arquivo index.html em seu navegador
@@ -62,7 +58,7 @@ Vinícius Eduardo Lima de Souza
 - GitHub: [@dadovinis](https://github.com/dadovinis)
 
 ## 📋 Informações do Trabalho
-- **Disciplina**: Estrutura de dados
+- **Disciplina**: Estruturas de dados
 - **Professor**: João Victor Dos Santos Pereira
 - **Instituição**: UNIVERSO EAD
 
